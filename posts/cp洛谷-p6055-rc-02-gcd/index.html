@@ -25,7 +25,7 @@ $$\sum_{i=1}^{n}\sum_{j=1}^{n}\sum_{p=1}^{\lfloor \frac{n}{j} \rfloor} \sum_{q=1
 $$\sum_{i=1}^{n}\sum_{j=1}^{n}\sum_{p=1}^{n} \sum_{q=1}^{n}[\gcd(i,j)=1][\gcd(p,q)=j]$$那么就是
 $$\sum_{i=1}^{n}\sum_{j=1}^{n}\sum_{k=1}^{n} [\gcd(i,j,k)=1]$$再来莫比乌斯反演">
   <meta itemprop="datePublished" content="2021-09-17T20:34:06+00:00">
-  <meta itemprop="dateModified" content="2026-12-03T08:37:00+00:00">
+  <meta itemprop="dateModified" content="2026-12-24T03:18:25+00:00">
   <meta itemprop="wordCount" content="525">
   <meta itemprop="keywords" content="莫比乌斯反演,杜教筛"><meta property="og:url" content="https://blog.messywind.top/posts/cp%E6%B4%9B%E8%B0%B7-p6055-rc-02-gcd/">
   <meta property="og:site_name" content="凌乱之风的博客">
@@ -42,7 +42,7 @@ $$\sum_{i=1}^{n}\sum_{j=1}^{n}\sum_{k=1}^{n} [\gcd(i,j,k)=1]$$再来莫比乌斯
   <meta property="og:type" content="article">
     <meta property="article:section" content="posts">
     <meta property="article:published_time" content="2021-09-17T20:34:06+00:00">
-    <meta property="article:modified_time" content="2026-12-03T08:37:00+00:00">
+    <meta property="article:modified_time" content="2026-12-24T03:18:25+00:00">
     <meta property="article:tag" content="莫比乌斯反演">
     <meta property="article:tag" content="杜教筛">
 
@@ -57,7 +57,7 @@ $$\sum_{i=1}^{n}\sum_{j=1}^{n}\sum_{p=1}^{\lfloor \frac{n}{j} \rfloor} \sum_{q=1
 $$\sum_{i=1}^{n}\sum_{j=1}^{n}\sum_{p=1}^{n} \sum_{q=1}^{n}[\gcd(i,j)=1][\gcd(p,q)=j]$$那么就是
 $$\sum_{i=1}^{n}\sum_{j=1}^{n}\sum_{k=1}^{n} [\gcd(i,j,k)=1]$$再来莫比乌斯反演">
 <meta name="application-name" content="凌乱之风的博客">
-<meta name="apple-mobile-web-app-title" content="凌乱之风的博客"><meta name="theme-color" data-light="#f8f8f8" data-dark="#252627" content="#f8f8f8"><meta name="msapplication-TileColor" content="#da532c"><link rel="icon" href="images/favicon.ico"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5"><link rel="canonical" type="text/html" href="https://blog.messywind.top/posts/cp%E6%B4%9B%E8%B0%B7-p6055-rc-02-gcd/" title="[洛谷 P6055] [RC-02] GCD - 凌乱之风的博客" /><link rel="prev" type="text/html" href="https://blog.messywind.top/posts/cp2019-icpc%E8%A5%BF%E5%AE%89%E9%82%80%E8%AF%B7%E8%B5%9B-product/" title="[2019 ICPC西安邀请赛] Product" /><link rel="next" type="text/html" href="https://blog.messywind.top/posts/cp2018-icpc%E5%BE%90%E5%B7%9E%E7%BD%91%E7%BB%9C%E8%B5%9B-easy-math/" title="[2018 ICPC徐州网络赛] Easy Math" /><link rel="alternate" type="text/markdown" href="https://blog.messywind.top/posts/cp%E6%B4%9B%E8%B0%B7-p6055-rc-02-gcd/index.md" title="[洛谷 P6055] [RC-02] GCD - 凌乱之风的博客"><link rel="stylesheet" href="/css/style.min.css"><link rel="preload" href="/lib/fontawesome-free/all.min.css" as="style" onload="this.removeAttribute('onload');this.rel='stylesheet'">
+<meta name="apple-mobile-web-app-title" content="凌乱之风的博客"><meta name="theme-color" data-light="#f3ede6" data-dark="#0a0014" content="#f3ede6"><meta name="msapplication-TileColor" content="#881144"><link rel="icon" href="/images/favicon.ico"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="mask-icon" href="/safari-pinned-tab.svg" color="#aa1656"><link rel="canonical" type="text/html" href="https://blog.messywind.top/posts/cp%E6%B4%9B%E8%B0%B7-p6055-rc-02-gcd/" title="[洛谷 P6055] [RC-02] GCD - 凌乱之风的博客" /><link rel="prev" type="text/html" href="https://blog.messywind.top/posts/cp2019-icpc%E8%A5%BF%E5%AE%89%E9%82%80%E8%AF%B7%E8%B5%9B-product/" title="[2019 ICPC西安邀请赛] Product" /><link rel="next" type="text/html" href="https://blog.messywind.top/posts/cp2018-icpc%E5%BE%90%E5%B7%9E%E7%BD%91%E7%BB%9C%E8%B5%9B-easy-math/" title="[2018 ICPC徐州网络赛] Easy Math" /><link rel="alternate" type="text/markdown" href="https://blog.messywind.top/posts/cp%E6%B4%9B%E8%B0%B7-p6055-rc-02-gcd/index.md" title="[洛谷 P6055] [RC-02] GCD - 凌乱之风的博客"><link rel="stylesheet" href="/css/style.min.css"><link rel="preload" href="/lib/fontawesome-free/all.min.css" as="style" onload="this.removeAttribute('onload');this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="/lib/fontawesome-free/all.min.css"></noscript><link rel="preload" href="/lib/animate/animate.min.css" as="style" onload="this.removeAttribute('onload');this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="/lib/animate/animate.min.css"></noscript><script type="application/ld+json">
   {
@@ -69,18 +69,21 @@ $$\sum_{i=1}^{n}\sum_{j=1}^{n}\sum_{k=1}^{n} [\gcd(i,j,k)=1]$$再来莫比乌斯
       "@type": "WebPage",
       "@id": "https:\/\/blog.messywind.top\/posts\/cp%E6%B4%9B%E8%B0%B7-p6055-rc-02-gcd\/"
     },"genre": "posts","keywords": "莫比乌斯反演, 杜教筛","wordcount":  525 ,
-    "url": "https:\/\/blog.messywind.top\/posts\/cp%E6%B4%9B%E8%B0%B7-p6055-rc-02-gcd\/","datePublished": "2021-09-17T20:34:06+00:00","dateModified": "2026-12-03T08:37:00+00:00","publisher": {
+    "url": "https:\/\/blog.messywind.top\/posts\/cp%E6%B4%9B%E8%B0%B7-p6055-rc-02-gcd\/","datePublished": "2021-09-17T20:34:06+00:00","dateModified": "2026-12-24T03:18:25+00:00","publisher": {
       "@type": "Organization",
       "name": ""},"author": {
         "@type": "Person",
         "name": "凌乱之风"
       },"description": ""
   }
-  </script><script src="/js/head/color-scheme.min.js"></script></head>
+  </script><script src="/js/head/color-scheme.min.js"></script><link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almendra:ital,wght@0,400;0,700;1,400&family=Cormorant+Infant:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Noto+Serif+JP:wght@400;500;700&family=Noto+Serif+SC:wght@400;500;600;700&display=swap"></head>
   <body data-header-desktop="sticky" data-header-mobile="sticky"><div class="wrapper" data-page-style="normal"><a class="site-skip" href="#main-content">跳到主要内容</a><header class="desktop site-header" id="header-desktop">
   <div class="header-wrapper">
     <div class="header-title">
-      <a href="/" title="凌乱之风的博客"><img loading="lazy" src="/images/avatar.png" alt="凌乱之风的博客" data-title="凌乱之风的博客" width="26" height="26" class="logo" style="background: url(/images/loading.min.svg) no-repeat center;" onload="this.title=this.dataset.title;for(const i of ['style', 'data-title','onerror','onload']){this.removeAttribute(i);}this.dataset.lazyloaded='';" onerror="this.title=this.dataset.title;for(const i of ['style', 'data-title','onerror','onload']){this.removeAttribute(i);}"/><span class="header-title-text">凌乱之风的博客</span></a><span class="header-subtitle"></span></div>
+      <a href="/" title="凌乱之风的博客"><img loading="lazy" src="/images/avatar.png" alt="凌乱之风的博客" data-title="凌乱之风的博客" width="26" height="26" class="logo" style="background: url(/images/loading.min.svg) no-repeat center;" onload="this.title=this.dataset.title;for(const i of ['style', 'data-title','onerror','onload']){this.removeAttribute(i);}this.dataset.lazyloaded='';" onerror="this.title=this.dataset.title;for(const i of ['style', 'data-title','onerror','onload']){this.removeAttribute(i);}"/><span class="header-title-text">凌乱之风的博客</span><span class="am-brand-sub" aria-hidden="true">AVE MUJICA</span>
+      </a><span class="header-subtitle"></span></div>
     <nav aria-label="主导航">
       <ul class="menu"><li class="menu-item">
               <a class="menu-link" href="/archives/"><i class="fa-solid fa-archive fa-fw fa-sm" aria-hidden="true"></i> 归档</a></li><li class="menu-item has-children">
@@ -115,8 +118,11 @@ $$\sum_{i=1}^{n}\sum_{j=1}^{n}\sum_{k=1}^{n} [\gcd(i,j,k)=1]$$再来莫比乌斯
             <span class="search-button search-loading" id="search-loading-desktop">
               <i class="fa-solid fa-spinner fa-fw fa-spin" aria-hidden="true"></i>
             </span>
-          </li><li class="menu-item theme-switch" role="button" tabindex="0" aria-label="切换深浅色主题" title="切换主题">
-          <i class="fa-solid fa-adjust fa-fw" aria-hidden="true"></i>
+          </li><li class="menu-item am-header-bgm" role="button" tabindex="0" data-am-bgm-toggle aria-label="播放或暂停 Ave Mujica 背景音乐" title="播放 / 暂停《Ave Mujica》">
+          <i class="fa-solid fa-music fa-fw" aria-hidden="true"></i>
+        </li>
+        <li class="menu-item theme-switch" role="button" tabindex="0" aria-label="切换夜幕与晨曦主题" title="切换主题">
+          <i class="fa-solid fa-moon fa-fw" aria-hidden="true"></i>
         </li></ul>
     </nav>
   </div>
@@ -125,9 +131,14 @@ $$\sum_{i=1}^{n}\sum_{j=1}^{n}\sum_{k=1}^{n} [\gcd(i,j,k)=1]$$再来莫比乌斯
     <div class="header-wrapper">
       <div class="header-title">
         <a href="/" title="凌乱之风的博客"><img loading="lazy" src="/images/avatar.png" alt="凌乱之风的博客" data-title="凌乱之风的博客" width="26" height="26" class="logo" style="background: url(/images/loading.min.svg) no-repeat center;" onload="this.title=this.dataset.title;for(const i of ['style', 'data-title','onerror','onload']){this.removeAttribute(i);}this.dataset.lazyloaded='';" onerror="this.title=this.dataset.title;for(const i of ['style', 'data-title','onerror','onload']){this.removeAttribute(i);}"/><span class="header-title-text">凌乱之风的博客</span></a><span class="header-subtitle"></span></div>
-      <button type="button" class="menu-toggle" id="menu-toggle-mobile" aria-label="打开导航菜单" aria-expanded="false" aria-controls="menu-mobile">
-        <span></span><span></span><span></span>
-      </button>
+      <div class="am-mobile-actions">
+        <button type="button" class="am-mobile-bgm-btn am-header-bgm" data-am-bgm-toggle aria-label="播放或暂停 Ave Mujica 背景音乐" title="播放 / 暂停《Ave Mujica》">
+          <i class="fa-solid fa-music fa-fw" aria-hidden="true"></i>
+        </button>
+        <button type="button" class="menu-toggle" id="menu-toggle-mobile" aria-label="打开导航菜单" aria-expanded="false" aria-controls="menu-mobile">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
     <nav aria-label="主导航">
       <ul class="menu" id="menu-mobile"><li class="search-wrapper">
@@ -163,7 +174,8 @@ $$\sum_{i=1}^{n}\sum_{j=1}^{n}\sum_{k=1}^{n} [\gcd(i,j,k)=1]$$再来莫比乌斯
                       </li><li class="menu-item">
                         <a class="menu-link" href="/categories/%E5%8D%9A%E5%AE%A2/"><i class="fa-solid fa-file fa-fw fa-sm" aria-hidden="true"></i> 博客</a>
                       </li></ul></li><li class="menu-item"><a class="menu-link" href="/categories/%E8%AE%B0%E5%BD%95/"><i class="fa-solid fa-pencil fa-fw fa-sm" aria-hidden="true"></i> 记录</a></li><li class="menu-item"><a class="menu-link" href="/photos-wall/"><i class="fa-solid fa-camera fa-fw fa-sm" aria-hidden="true"></i> 照片墙</a></li><li class="menu-item"><a class="menu-link" href="/categories/%E6%B8%B8%E6%88%8F/"><i class="fa-solid fa-gamepad fa-fw fa-sm" aria-hidden="true"></i> 游戏</a></li><li class="menu-item"><a class="menu-link" href="/categories/%E7%94%B5%E5%AD%90%E4%B9%A6/"><i class="fa-solid fa-book fa-fw fa-sm" aria-hidden="true"></i> 电子书</a></li><li class="menu-item"><a class="menu-link" href="/tags/"><i class="fa-solid fa-tags fa-fw fa-sm" aria-hidden="true"></i> 标签</a></li><li class="menu-item"><a class="menu-link" href="/friends/"><i class="fa-solid fa-link fa-fw fa-sm" aria-hidden="true"></i> 友链</a></li><li class="menu-item"><a class="menu-link" href="/about/"><i class="fa-solid fa-info-circle fa-fw fa-sm" aria-hidden="true"></i> 关于我</a></li><li class="menu-item menu-system">
-          <span class="menu-system-item theme-switch" role="button" tabindex="0" aria-label="切换深浅色主题" title="切换主题"><i class="fa-solid fa-adjust fa-fw" aria-hidden="true"></i></span></li>
+          <span class="menu-system-item am-header-bgm" role="button" tabindex="0" data-am-bgm-toggle aria-label="播放或暂停 Ave Mujica 背景音乐" title="播放 / 暂停《Ave Mujica》"><i class="fa-solid fa-music fa-fw" aria-hidden="true"></i></span>
+          <span class="menu-system-item theme-switch" role="button" tabindex="0" aria-label="切换夜幕与晨曦主题" title="切换主题"><i class="fa-solid fa-moon fa-fw" aria-hidden="true"></i></span></li>
       </ul>
     </nav>
   </div>
@@ -177,7 +189,7 @@ $$\sum_{i=1}^{n}\sum_{j=1}^{n}\sum_{k=1}^{n} [\gcd(i,j,k)=1]$$再来莫比乌斯
   <article class="page single">
     <div class="header"><h1 class="single-title animate__animated animate__flipInX"><span>[洛谷 P6055] [RC-02] GCD</span>
       </h1></div><div class="post-meta">
-      <div class="post-meta-line"><span class="post-author"><a href="https://github.com/messywind" title="作者"target="_blank" rel="external nofollow noopener noreferrer author" class="author"><img loading="lazy" src="/images/avatar.png" alt="凌乱之风" data-title="凌乱之风" width="20" height="20" class="avatar" style="background: url(/images/loading.min.svg) no-repeat center;" onload="this.title=this.dataset.title;for(const i of ['style', 'data-title','onerror','onload']){this.removeAttribute(i);}this.dataset.lazyloaded='';" onerror="this.title=this.dataset.title;for(const i of ['style', 'data-title','onerror','onload']){this.removeAttribute(i);}"/>&nbsp;凌乱之风</a></span><span class="post-included-in">&nbsp;收录于 <a href="/categories/%E7%AE%97%E6%B3%95%E7%AB%9E%E8%B5%9B/" class="post-category" title="分类 - 算法竞赛"><i class="fa-regular fa-folder fa-fw" aria-hidden="true"></i> 算法竞赛</a></span></div><div class="post-meta-line"><span title="发布于 2021-09-17 20:34:06"><i class="fa-solid fa-calendar-days fa-fw me-1" aria-hidden="true"></i><time datetime="2021-09-17">2021-09-17</time></span>&nbsp;<span title="更新于 2026-12-03 08:37:00"><i class="fa-regular fa-calendar-check fa-fw me-1" aria-hidden="true"></i><time datetime="2026-12-03">2026-12-03</time></span>&nbsp;<span title="525 字"><i class="fa-solid fa-pencil-alt fa-fw me-1" aria-hidden="true"></i>约 600 字</span>&nbsp;<span><i class="fa-regular fa-clock fa-fw me-1" aria-hidden="true"></i>预计阅读 2 分钟</span>&nbsp;<span id="busuanzi_container_page_pv" class="busuanzi_visitors comment-visitors" data-flag-title="[洛谷 P6055] [RC-02] GCD"><i class="fa-regular fa-eye fa-fw me-1" aria-hidden="true"></i><span id="busuanzi_value_page_pv">-</span>&nbsp;次阅读
+      <div class="post-meta-line"><span class="post-author"><a href="https://github.com/messywind" title="作者"target="_blank" rel="external nofollow noopener noreferrer author" class="author"><img loading="lazy" src="/images/avatar.png" alt="凌乱之风" data-title="凌乱之风" width="20" height="20" class="avatar" style="background: url(/images/loading.min.svg) no-repeat center;" onload="this.title=this.dataset.title;for(const i of ['style', 'data-title','onerror','onload']){this.removeAttribute(i);}this.dataset.lazyloaded='';" onerror="this.title=this.dataset.title;for(const i of ['style', 'data-title','onerror','onload']){this.removeAttribute(i);}"/>&nbsp;凌乱之风</a></span><span class="post-included-in">&nbsp;收录于 <a href="/categories/%E7%AE%97%E6%B3%95%E7%AB%9E%E8%B5%9B/" class="post-category" title="分类 - 算法竞赛"><i class="fa-regular fa-folder fa-fw" aria-hidden="true"></i> 算法竞赛</a></span></div><div class="post-meta-line"><span title="发布于 2021-09-17 20:34:06"><i class="fa-solid fa-calendar-days fa-fw me-1" aria-hidden="true"></i><time datetime="2021-09-17">2021-09-17</time></span>&nbsp;<span title="更新于 2026-12-24 03:18:25"><i class="fa-regular fa-calendar-check fa-fw me-1" aria-hidden="true"></i><time datetime="2026-12-24">2026-12-24</time></span>&nbsp;<span title="525 字"><i class="fa-solid fa-pencil-alt fa-fw me-1" aria-hidden="true"></i>约 600 字</span>&nbsp;<span><i class="fa-regular fa-clock fa-fw me-1" aria-hidden="true"></i>预计阅读 2 分钟</span>&nbsp;<span id="busuanzi_container_page_pv" class="busuanzi_visitors comment-visitors" data-flag-title="[洛谷 P6055] [RC-02] GCD"><i class="fa-regular fa-eye fa-fw me-1" aria-hidden="true"></i><span id="busuanzi_value_page_pv">-</span>&nbsp;次阅读
           </span>&nbsp;</div>
     </div><div class="details toc" id="toc-static" data-kept="false">
         <div class="details-summary toc-title">
@@ -302,7 +314,7 @@ $$\sum_{d=1}^{n}\mu(d) \lfloor\frac{n}{d}\rfloor^3$$<p>就可以用杜教筛了<
   <div class="post-info">
     <div class="post-info-line">
       <div class="post-info-mod">
-        <span title="更新于 2026-12-03 08:37:00">更新于 2026-12-03&nbsp;</span>
+        <span title="更新于 2026-12-24 03:18:25">更新于 2026-12-24&nbsp;</span>
       </div></div><div class="post-info-line">
         <div class="post-info-md"><span><a href="/posts/cp%E6%B4%9B%E8%B0%B7-p6055-rc-02-gcd/index.md" title="阅读原始文档" class="link-to-markdown">阅读原始文档</a></span></div>
         <div class="post-info-share">
@@ -344,14 +356,179 @@ $$\sum_{d=1}^{n}\mu(d) \lfloor\frac{n}{d}\rfloor^3$$<p>就可以用杜教筛了<
 
   <aside class="toc" id="toc-auto" aria-label="目录"><h2 class="toc-title">目录&nbsp;<i class="toc-icon fa-solid fa-angle-down fa-fw" aria-hidden="true"></i></h2>
       <div class="toc-content" id="toc-content-auto"></div></aside></main><footer class="footer">
-    <div class="footer-container"><div class="footer-line powered">由 <a href="https://gohugo.io/" target="_blank" rel="external nofollow noopener noreferrer" title="Hugo 0.139.0">Hugo</a> 强力驱动 | 主题 - <a href="https://github.com/hugo-fixit/FixIt" target="_blank" rel="external" title="FixIt v0.3.15">FixIt</a>
+    <div class="footer-container"><div class="am-footer-stage" aria-hidden="true">
+    <div class="am-footer-crest">
+      <span class="am-footer-line"></span>
+      <svg class="am-crest-moon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="24" cy="24" r="21" stroke="currentColor" stroke-width="0.9" stroke-dasharray="3 4" opacity="0.65"/>
+        <circle cx="24" cy="24" r="15.5" stroke="currentColor" stroke-width="0.7" opacity="0.4"/>
+        <path d="M27.8 11.5C20.9 12.2 15.6 18.0 15.6 25.0C15.6 31.8 20.6 37.3 27.1 38.2C22.4 39.2 17.3 37.6 13.9 33.9C9.0 28.5 9.4 20.2 14.8 15.3C18.4 12.0 23.3 10.7 27.8 11.5Z" fill="currentColor"/>
+        <path d="M31.5 19.5L32.8 22.8L36.2 24.0L32.8 25.2L31.5 28.5L30.2 25.2L26.8 24.0L30.2 22.8L31.5 19.5Z" fill="currentColor"/>
+      </svg>
+      <span class="am-footer-line"></span>
+    </div>
+    <p class="am-footer-motto"><em>Welcome to the World of Ave Mujica</em> · 凌乱之风の記録劇場</p>
+    <div class="am-footer-marquee">
+      <div class="am-footer-marquee-track">
+        <span>AVE MUJICA</span><span>✦</span><span>MASQUERADE ARCHIVE</span><span>☾</span><span>PRIMA AURORA</span><span>✦</span><span>MESSYWIND CHRONICLES</span><span>☾</span>
+        <span>AVE MUJICA</span><span>✦</span><span>MASQUERADE ARCHIVE</span><span>☾</span><span>PRIMA AURORA</span><span>✦</span><span>MESSYWIND CHRONICLES</span><span>☾</span>
+      </div>
+    </div>
+  </div><div class="footer-line powered">由 <a href="https://gohugo.io/" target="_blank" rel="external nofollow noopener noreferrer" title="Hugo 0.139.0">Hugo</a> 强力驱动 | 主题 - <a href="https://github.com/hugo-fixit/FixIt" target="_blank" rel="external" title="FixIt v0.3.15">FixIt</a>
         </div><div class="footer-line copyright" itemscope itemtype="http://schema.org/CreativeWork"><i class="fa-regular fa-copyright fa-fw" aria-hidden="true"></i>
             <span itemprop="copyrightYear">2020 - 2026</span><span class="author" itemprop="copyrightHolder">
               <a href="https://github.com/messywind"target="_blank" rel="external nofollow noopener noreferrer">凌乱之风</a></span></div><div class="footer-line visitor">
           <span id="busuanzi_container_site_uv" title='总访客数'><i class="fa-regular fa-user fa-fw me-1" aria-hidden="true"></i><span id="busuanzi_value_site_uv"><i class="fa-solid fa-spinner fa-spin fa-fw" aria-hidden="true"></i></span></span><span id="busuanzi_container_site_pv" class="footer-divider" title='总访问量'><i class="fa-regular fa-eye fa-fw me-1" aria-hidden="true"></i><span id="busuanzi_value_site_pv"><i class="fa-solid fa-spinner fa-spin fa-fw" aria-hidden="true"></i></span></span>
         </div></div>
   </footer></div><div class="widgets"><div class="fixed-buttons animate__faster d-none"><div class="fixed-button back-to-top" role="button" aria-label="回到顶部"><i class="fa-solid fa-arrow-up fa-fw" aria-hidden="true"></i><span class="variant-numeric d-none">0%</span>
-        </div><div class="fixed-button view-comments d-none" role="button" aria-label="查看评论"><i class="fa-solid fa-comment fa-fw" aria-hidden="true"></i></div></div><div id="mask"></div><noscript>
+        </div><div class="fixed-button view-comments d-none" role="button" aria-label="查看评论"><i class="fa-solid fa-comment fa-fw" aria-hidden="true"></i></div></div><div id="mask"></div><div class="am-route-progress" id="am-route-progress" aria-hidden="true"></div>
+  <div class="am-stage-backdrop" aria-hidden="true">
+    <div class="am-stage-wash"></div>
+    <div class="am-stage-spotlight am-stage-spotlight--left"></div>
+    <div class="am-stage-spotlight am-stage-spotlight--right"></div>
+    <div class="am-stage-spotlight am-stage-spotlight--center"></div>
+    <div class="am-stage-truss am-stage-truss--left"></div>
+    <div class="am-stage-truss am-stage-truss--right"></div>
+    <div class="am-stage-grain"></div>
+    <canvas class="am-stage-particles" id="am-stage-particles"></canvas>
+    <div class="am-side-deco am-side-deco--left">
+      <div class="am-side-deco-track">
+        <span>AVE MUJICA ✦ MASQUERADE ARCHIVE ☾ WELCOME TO THE NIGHT ✦ PRIMA AURORA ☾ MESSYWIND ✦&nbsp;</span>
+        <span>AVE MUJICA ✦ MASQUERADE ARCHIVE ☾ WELCOME TO THE NIGHT ✦ PRIMA AURORA ☾ MESSYWIND ✦&nbsp;</span>
+      </div>
+    </div>
+    <div class="am-side-deco am-side-deco--right">
+      <div class="am-side-deco-track">
+        <span>MEMENTO MORI ☾ NOCTURNAL CHRONICLES ✦ MASQUERADE RHAPSODY ☾ CODE &amp; DREAMS ✦&nbsp;</span>
+        <span>MEMENTO MORI ☾ NOCTURNAL CHRONICLES ✦ MASQUERADE RHAPSODY ☾ CODE &amp; DREAMS ✦&nbsp;</span>
+      </div>
+    </div>
+    <svg class="am-corner-astrolabe" viewBox="0 0 260 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="130" cy="130" r="118" stroke="currentColor" stroke-width="0.9" stroke-dasharray="6 8" opacity="0.35"/>
+      <circle cx="130" cy="130" r="94" stroke="currentColor" stroke-width="0.8" opacity="0.25"/>
+      <circle cx="130" cy="130" r="68" stroke="currentColor" stroke-width="0.8" stroke-dasharray="2 6" opacity="0.4"/>
+      <path d="M130 12V248M12 130H248" stroke="currentColor" stroke-width="0.6" opacity="0.22"/>
+      <path d="M150 62C113 66 86 96 86 132C86 168 112 197 146 202C121 207 94 198 76 179C50 151 52 107 80 81C99 63 125 57 150 62Z" fill="currentColor" opacity="0.24"/>
+      <circle cx="224" cy="130" r="4" fill="currentColor" opacity="0.6"/>
+      <circle cx="130" cy="36" r="3" fill="currentColor" opacity="0.5"/>
+    </svg>
+  </div><div class="am-curtain" id="am-curtain" role="dialog" aria-modal="true" aria-labelledby="am-curtain-title" hidden>
+    <div class="am-curtain-panel am-curtain-panel--left" aria-hidden="true"></div>
+    <div class="am-curtain-panel am-curtain-panel--right" aria-hidden="true"></div>
+    <div class="am-curtain-video" aria-hidden="true">
+      <video class="am-ambient-video" src="/video/avemujica-bg.mp4" autoplay muted loop playsinline preload="metadata"></video>
+    </div>
+    <div class="am-curtain-candle" aria-hidden="true"></div>
+    <img class="am-curtain-sakiko" src="/images/ave-mujica/renders/oblivionis-movie.webp" alt="" aria-hidden="true" loading="eager" decoding="async">
+    <div class="am-curtain-card">
+      <span class="am-corner am-corner--tl" aria-hidden="true"></span>
+      <span class="am-corner am-corner--tr" aria-hidden="true"></span>
+      <span class="am-corner am-corner--bl" aria-hidden="true"></span>
+      <span class="am-corner am-corner--br" aria-hidden="true"></span>
+      <div class="am-curtain-seal" aria-hidden="true">
+        <svg viewBox="0 0 88 88" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="44" cy="44" r="40" stroke="currentColor" stroke-width="1" stroke-dasharray="4 5"/>
+          <circle cx="44" cy="44" r="31" stroke="currentColor" stroke-width="0.8" opacity="0.65"/>
+          <path d="M51 20C38 21.3 28 32 28 45C28 57.5 37.2 67.8 49.4 69.5C40.7 71.3 31.3 68.3 25.1 61.5C16.2 51.6 17 36.4 26.9 27.5C33.5 21.5 42.5 18.8 51 20Z" fill="currentColor"/>
+          <path d="M57 35L59.4 41.2L65.6 43.5L59.4 45.8L57 52L54.6 45.8L48.4 43.5L54.6 41.2L57 35Z" fill="currentColor"/>
+        </svg>
+      </div>
+      <p class="am-curtain-eyebrow">BanG Dream! · Ave Mujica</p>
+      <h2 class="am-curtain-title" id="am-curtain-title">ようこそ、Ave Mujica の世界へ</h2>
+      <p class="am-curtain-sub">凌乱之风的个人剧场。<br>帷幕将启，即将随机奏响 <em>Ave Mujica</em> 乐章（6 首收录）。</p>
+      <div class="am-curtain-actions">
+        <button type="button" class="am-btn-masquerade am-curtain-enter" id="am-curtain-play">
+          <span class="am-btn-moon" aria-hidden="true">☾</span>
+          <span>揭开帷幕 · 奏响乐章</span>
+        </button>
+        <button type="button" class="am-curtain-silent" id="am-curtain-silent">静默入场 · Enter Silently</button>
+      </div>
+      <p class="am-curtain-footnote">ACT I — MASQUERADE · ENTER OR CLICK</p>
+    </div>
+  </div><div class="am-player" id="am-player" role="region" aria-label="Ave Mujica 剧场音乐播放器" data-state="paused">
+    <audio id="am-bgm-audio" src="/audio/ave-mujica.mp3" preload="metadata"></audio>
+    <div class="am-player-deck" id="am-player-deck" hidden>
+      <span class="am-corner am-corner--tl" aria-hidden="true"></span>
+      <span class="am-corner am-corner--tr" aria-hidden="true"></span>
+      <span class="am-corner am-corner--bl" aria-hidden="true"></span>
+      <span class="am-corner am-corner--br" aria-hidden="true"></span>
+      <div class="am-player-deck-head">
+        <div class="am-player-title-col">
+          <p class="am-player-kicker" id="am-player-kicker">NOW PERFORMING · SHUFFLE</p>
+          <h3 class="am-player-track" id="am-player-track">Ave Mujica</h3>
+          <p class="am-player-artist" id="am-player-artist">BanG Dream! Ave Mujica</p>
+        </div>
+        <img class="am-player-stamp" src="/images/ave-mujica/stamps/sakiko-1.png" alt="" aria-hidden="true" loading="lazy">
+        <button type="button" class="am-player-icon-btn" id="am-player-collapse" aria-label="收起播放器" title="收起">
+          <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+        </button>
+      </div>
+      <p class="am-player-lyric" id="am-player-lyric">「 ようこそ、Ave Mujica の世界へ 」</p>
+      <div class="am-player-progress-wrap">
+        <span class="am-player-time" id="am-player-current">00:00</span>
+        <input type="range" class="am-player-seek" id="am-player-seek" min="0" max="100" value="0" step="0.1" aria-label="播放进度">
+        <span class="am-player-time" id="am-player-duration">00:00</span>
+      </div>
+      <div class="am-player-controls">
+        <div class="am-player-transport">
+          <button type="button" class="am-player-icon-btn" id="am-player-prev" aria-label="上一首" title="上一首">
+            <i class="fa-solid fa-backward-step" aria-hidden="true"></i>
+          </button>
+          <button type="button" class="am-player-play-main" id="am-player-toggle-deck" aria-label="播放或暂停">
+            <i class="fa-solid fa-play" aria-hidden="true"></i>
+            <span>奏响</span>
+          </button>
+          <button type="button" class="am-player-icon-btn" id="am-player-next" aria-label="下一首" title="下一首">
+            <i class="fa-solid fa-forward-step" aria-hidden="true"></i>
+          </button>
+        </div>
+        <div class="am-player-aux">
+          <button type="button" class="am-player-icon-btn is-mode-active" id="am-player-mode" aria-label="切换播放模式" title="随机播放">
+            <i class="fa-solid fa-shuffle" aria-hidden="true"></i>
+          </button>
+          <div class="am-player-volume-wrap">
+            <button type="button" class="am-player-icon-btn" id="am-player-mute" aria-label="静音切换" title="静音">
+              <i class="fa-solid fa-volume-high" aria-hidden="true"></i>
+            </button>
+            <input type="range" class="am-player-volume" id="am-player-volume" min="0" max="1" value="0.55" step="0.01" aria-label="音量">
+          </div>
+          <button type="button" class="am-player-icon-btn" id="am-player-replay-curtain" aria-label="重温开幕帷幕" title="重温开幕帷幕">
+            <i class="fa-solid fa-masks-theater" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+      <div class="am-player-setlist-wrap">
+        <div class="am-player-setlist-head">
+          <span>SETLIST · 6 TRACKS</span>
+          <span id="am-player-mode-label">随机播放</span>
+        </div>
+        <ul class="am-player-playlist" id="am-player-playlist" aria-label="曲目列表"></ul>
+      </div>
+    </div>
+
+    <div class="am-player-pill">
+      <button type="button" class="am-player-disc" id="am-player-toggle" aria-label="播放或暂停" title="播放 / 暂停">
+        <svg class="am-disc-orbit" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="28" cy="28" r="25" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4"/>
+          <circle cx="28" cy="28" r="19" stroke="currentColor" stroke-width="0.7" opacity="0.55"/>
+          <circle cx="53" cy="28" r="2.2" fill="currentColor"/>
+        </svg>
+        <span class="am-disc-core" aria-hidden="true">
+          <i class="fa-solid fa-play am-disc-icon"></i>
+        </span>
+      </button>
+      <button type="button" class="am-player-pill-info" id="am-player-expand" aria-expanded="false" aria-controls="am-player-deck">
+        <span class="am-player-pill-title" id="am-player-pill-title">Ave Mujica</span>
+        <span class="am-player-pill-status" id="am-player-status">点击奏响 · 随机</span>
+      </button>
+      <button type="button" class="am-player-pill-next" id="am-player-next-pill" aria-label="切换下一首" title="下一首">
+        <i class="fa-solid fa-forward-step" aria-hidden="true"></i>
+      </button>
+      <span class="am-player-eq" aria-hidden="true">
+        <i></i><i></i><i></i><i></i>
+      </span>
+    </div>
+  </div><noscript>
     <div class="noscript-warning">该网站在启用 JavaScript 的情况下效果最佳。</div>
   </noscript>
 </div><link rel="preload" href="/lib/katex/katex.min.css" as="style" onload="this.removeAttribute('onload');this.rel='stylesheet'">

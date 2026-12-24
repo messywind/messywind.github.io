@@ -2,13 +2,14 @@
 
 
 &lt;div class=&#34;about-profile&#34;&gt;
-  &lt;section class=&#34;about-hero&#34; aria-labelledby=&#34;about-hero-title&#34;&gt;
+  &lt;section class=&#34;about-hero am-about-hero-sakiko&#34; aria-labelledby=&#34;about-hero-title&#34;&gt;
+    &lt;img class=&#34;am-about-sakiko-render&#34; src=&#34;/images/ave-mujica/renders/sakiko-stage-tv.png&#34; alt=&#34;&#34; aria-hidden=&#34;true&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
     &lt;div class=&#34;about-hero-copy&#34;&gt;
-      &lt;p class=&#34;about-eyebrow&#34;&gt;About Messywind&lt;/p&gt;
+      &lt;p class=&#34;about-eyebrow&#34;&gt;CAST · 幕后之人&lt;/p&gt;
       &lt;h2 id=&#34;about-hero-title&#34;&gt;凌乱之风&lt;/h2&gt;
-      &lt;p class=&#34;about-hero-lead&#34;&gt;常驻济南，软件工程出身。这里放着我的联系方式、社交账号、竞赛主页和游戏 ID，也顺手把散落的信息收拢成一张更好看的名片。&lt;/p&gt;
+      &lt;p class=&#34;about-hero-lead&#34;&gt;现居浙江杭州，软件工程出身。这里留着我的联系方式、社交账号、竞赛主页与游戏 ID。&lt;/p&gt;
       &lt;div class=&#34;about-hero-tags&#34; aria-label=&#34;个人标签&#34;&gt;
-        &lt;span&gt;山东济南&lt;/span&gt;
+        &lt;span&gt;浙江杭州&lt;/span&gt;
         &lt;span&gt;软件工程&lt;/span&gt;
         &lt;span&gt;算法竞赛&lt;/span&gt;
         &lt;span&gt;机器学习&lt;/span&gt;
@@ -34,7 +35,7 @@
     &lt;div class=&#34;about-fact-grid&#34;&gt;
       &lt;div class=&#34;about-fact&#34;&gt;
         &lt;span&gt;常驻位置&lt;/span&gt;
-        &lt;strong&gt;山东济南&lt;/strong&gt;
+        &lt;strong&gt;浙江杭州&lt;/strong&gt;
       &lt;/div&gt;
       &lt;div class=&#34;about-fact&#34;&gt;
         &lt;span&gt;年龄&lt;/span&gt;
