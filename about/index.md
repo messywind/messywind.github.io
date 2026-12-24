@@ -18,7 +18,7 @@
     &lt;/div&gt;
     &lt;div class=&#34;about-hero-card&#34; aria-label=&#34;个人概览&#34;&gt;
       &lt;span class=&#34;about-avatar-ring&#34;&gt;
-        &lt;img class=&#34;about-avatar&#34; src=&#34;/images/avatar.png&#34; alt=&#34;凌乱之风头像&#34;&gt;
+        &lt;img class=&#34;about-avatar&#34; src=&#34;/images/avatar.png?v=20261224&#34; alt=&#34;凌乱之风头像&#34;&gt;
       &lt;/span&gt;
       &lt;div&gt;
         &lt;p&gt;Messywind&lt;/p&gt;
@@ -99,11 +99,6 @@
         &lt;img src=&#34;/images/about-icons/tiktok.svg&#34; alt=&#34;&#34; aria-hidden=&#34;true&#34;&gt;
         &lt;span&gt;抖音&lt;/span&gt;
         &lt;strong&gt;Messywind1&lt;/strong&gt;
-      &lt;/div&gt;
-      &lt;div class=&#34;about-account&#34;&gt;
-        &lt;img src=&#34;/images/about-icons/xiaohongshu.svg&#34; alt=&#34;&#34; aria-hidden=&#34;true&#34;&gt;
-        &lt;span&gt;小红书&lt;/span&gt;
-        &lt;strong&gt;messywind&lt;/strong&gt;
       &lt;/div&gt;
       &lt;a class=&#34;about-account&#34; href=&#34;https://s.weibo.com/user?q=%E5%87%8C%E4%B9%B1%E4%B9%8B%E9%A3%8E_&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;
         &lt;img src=&#34;/images/about-icons/weibo.svg&#34; alt=&#34;&#34; aria-hidden=&#34;true&#34;&gt;
