@@ -33,14 +33,14 @@ function loadScriptOnce(src) {
   return promise;
 }
 
-// Left wing (open full height): Timoris (top) · Amoris (mid) · Oblivionis (bottom)
-// Right wing (clear of ACT 00 rail & bottom-right player pill): Mortis (top) · Doloris (lower-mid)
+// Left wing (3 disjoint vertical bands inside the open left gutter, below the 108px top navbar)
+// Right wing (2 disjoint vertical bands inside the open right gutter, below navbar & above bottom-right player pill)
 const BAND_CONFIG = [
-  { id: "timoris",    role: "bass",   url: "/live2d/ave-mujica/timoris/model.json",    side: "left",  xOff: 0,  yFrac: 0.27, hFrac: 0.30, z: 1 },
-  { id: "amoris",     role: "drums",  url: "/live2d/ave-mujica/amoris/model.json",     side: "left",  xOff: 22, yFrac: 0.56, hFrac: 0.31, z: 2 },
-  { id: "oblivionis", role: "piano",  url: "/live2d/ave-mujica/oblivionis/model.json", side: "left",  xOff: 0,  yFrac: 0.85, hFrac: 0.35, z: 3 },
-  { id: "mortis",     role: "guitar", url: "/live2d/ave-mujica/mortis/model.json",     side: "right", xOff: 0,  yFrac: 0.34, hFrac: 0.35, z: 1 },
-  { id: "doloris",    role: "vocals", url: "/live2d/ave-mujica/doloris/model.json",    side: "right", xOff: 0,  yFrac: 0.71, hFrac: 0.37, z: 2 },
+  { id: "timoris",    role: "bass",   url: "/live2d/ave-mujica/timoris/model.json",    side: "left",  slotCenter: 0.165, slotFrac: 0.34, z: 1 },
+  { id: "amoris",     role: "drums",  url: "/live2d/ave-mujica/amoris/model.json",     side: "left",  slotCenter: 0.50,  slotFrac: 0.34, z: 2 },
+  { id: "oblivionis", role: "piano",  url: "/live2d/ave-mujica/oblivionis/model.json", side: "left",  slotCenter: 0.835, slotFrac: 0.34, z: 3 },
+  { id: "mortis",     role: "guitar", url: "/live2d/ave-mujica/mortis/model.json",     side: "right", slotCenter: 0.235, slotFrac: 0.46, z: 1 },
+  { id: "doloris",    role: "vocals", url: "/live2d/ave-mujica/doloris/model.json",    side: "right", slotCenter: 0.765, slotFrac: 0.46, z: 2 },
 ];
 
 export async function createAveMujicaLive2DBand(canvas) {
@@ -62,11 +62,12 @@ export async function createAveMujicaLive2DBand(canvas) {
     backgroundAlpha: 0,
     antialias: true,
     autoStart: true,
-    resolution: Math.min(window.devicePixelRatio || 1, 2),
+    resolution: Math.min(window.devicePixelRatio || 1, 1.5),
     autoDensity: true,
     width: window.innerWidth || 1440,
     height: window.innerHeight || 900,
   });
+  app.ticker.maxFPS = 30;
   app.stage.sortableChildren = true;
 
   const members = {};
@@ -102,22 +103,31 @@ export async function createAveMujicaLive2DBand(canvas) {
     const h = window.innerHeight || 900;
     app.renderer.resize(w, h);
 
-    // Left wing hugs far-left margin; right wing sits cleanly inward from the ACT 00 chapter rail
-    const leftX = Math.max(92, Math.min(148, w * 0.075));
-    const rightX = w - Math.max(198, Math.min(258, w * 0.148));
+    // Keep all 5 mascots strictly inside the open side gutters outside the 1100px center column,
+    // strictly below the 108px fixed top header, and cleanly above the bottom-right player pill.
+    const stageTop = 108;
+    const gutterW = Math.max(96, Math.min(300, (w - 1112) / 2));
+    const leftX = gutterW * 0.5;
+    const rightX = w - gutterW * 0.5;
+    const leftUsableH = Math.max(340, h - stageTop - 18);
+    const rightUsableH = Math.max(300, h - stageTop - 104);
+    const maxHByGutter = Math.max(150, (gutterW - 10) / 0.56);
 
     for (const cfg of BAND_CONFIG) {
       const entry = members[cfg.id];
       if (!entry?.model) continue;
       const model = entry.model;
       const natH = model.internalModel?.originalHeight || model.internalModel?.height || 1024;
-      const targetH = Math.max(220, h * cfg.hFrac);
+      const isLeft = cfg.side === "left";
+      const usableH = isLeft ? leftUsableH : rightUsableH;
+      const maxCap = isLeft ? 275 : 300;
+      const targetH = Math.max(145, Math.min(usableH * cfg.slotFrac, maxHByGutter, maxCap));
       const scale = targetH / natH;
       model.scale.set(scale);
-      model.anchor.set(0.5, 0.54);
+      model.anchor.set(0.5, 0.52);
       model.zIndex = cfg.z || 1;
-      model.x = (cfg.side === "left" ? leftX : rightX) + (cfg.xOff || 0);
-      model.y = h * cfg.yFrac;
+      model.x = isLeft ? leftX : rightX;
+      model.y = stageTop + usableH * cfg.slotCenter;
     }
   };
 

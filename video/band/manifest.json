@@ -1,28 +1,33 @@
 {
-  "_readme": "透明通道演奏视频清单：每个成员配置 webm（Chrome/Edge/Firefox VP9 Alpha）与可选 mov（Safari HEVC Alpha）。留空时该成员自动使用官方 Live2D 兜底。",
+  "_readme": "透明通道演奏视频清单：前奏保持官方 Live2D 看板娘形态，人声歌词开始时全团无缝切入透明演奏视频并随 5 频段音乐实时变速。",
   "members": {
+    "amoris": {
+      "webm": "/video/band/amoris.webm?v=3",
+      "mov": "/video/band/amoris.mov?v=3",
+      "baseRate": 1.05,
+      "burstRate": 1.65
+    },
     "oblivionis": {
-      "webm": "",
-      "mov": "",
+      "webm": "/video/band/oblivionis.webm?v=3",
+      "mov": "/video/band/oblivionis.mov?v=3",
       "baseRate": 1.0,
       "burstRate": 1.55
     },
+    "mortis": {
+      "webm": "/video/band/mortis.webm?v=3",
+      "mov": "/video/band/mortis.mov?v=3",
+      "baseRate": 1.0,
+      "burstRate": 1.5
+    },
     "timoris": {
-      "webm": "",
-      "mov": "",
+      "webm": "/video/band/timoris.webm?v=3",
+      "mov": "/video/band/timoris.mov?v=3",
       "baseRate": 0.96,
       "burstRate": 1.38
     },
-    "amoris":     { "webm": "", "mov": "", "baseRate": 1.05, "burstRate": 1.65 },
-    "mortis": {
-      "webm": "",
-      "mov": "",
-      "baseRate": 1.0,
-      "burstRate": 1.52
-    },
     "doloris": {
-      "webm": "",
-      "mov": "",
+      "webm": "/video/band/doloris.webm?v=3",
+      "mov": "/video/band/doloris.mov?v=3",
       "baseRate": 1.0,
       "burstRate": 1.42
     }
