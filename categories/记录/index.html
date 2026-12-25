@@ -10,7 +10,7 @@
   <meta itemprop="name" content="记录">
   <meta itemprop="description" content="凌乱之风的博客">
   <meta itemprop="datePublished" content="2026-12-23T14:00:00+00:00">
-  <meta itemprop="dateModified" content="2026-12-25T04:44:17+00:00"><meta property="og:url" content="https://blog.messywind.top/categories/%E8%AE%B0%E5%BD%95/">
+  <meta itemprop="dateModified" content="2026-12-25T08:46:04+00:00"><meta property="og:url" content="https://blog.messywind.top/categories/%E8%AE%B0%E5%BD%95/">
   <meta property="og:site_name" content="凌乱之风的博客">
   <meta property="og:title" content="记录">
   <meta property="og:description" content="凌乱之风的博客">
@@ -31,7 +31,7 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almendra:ital,wght@0,400;0,700;1,400&family=Cormorant+Infant:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Noto+Serif+JP:wght@400;500;700&family=Noto+Serif+SC:wght@400;500;600;700&display=swap"></head>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almendra:ital,wght@0,400;0,700;1,400&family=Cormorant+Infant:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Noto+Serif+JP:wght@400;500;700&family=Noto+Serif+SC:wght@400;500;600;700&display=optional"></head>
   <body data-header-desktop="sticky" data-header-mobile="sticky"><div class="wrapper" data-page-style="normal"><a class="site-skip" href="#main-content">跳到主要内容</a><header class="desktop site-header am-hud-header am-proscenium-header" id="header-desktop">
   <div class="header-wrapper am-hud-wrapper">
     <div class="header-title am-hud-brand">
@@ -167,7 +167,7 @@
         <div class="am-orbital-ring am-orbital-ring--outer" aria-hidden="true"></div>
         <div class="am-orbital-ring am-orbital-ring--inner" aria-hidden="true"></div>
         <div class="am-orbital-core">
-          <img src="/images/ave-mujica/renders/oblivionis-movie.webp" alt="" aria-hidden="true" loading="lazy">
+          <img src="/images/ave-mujica/renders/oblivionis-movie.webp" alt="" aria-hidden="true" width="1600" height="2400" loading="lazy">
           <a class="am-orbital-home-btn" href="/" data-am-nav-link>
             <span>OBLIVIONIS</span>
             <strong>返回序幕</strong>
@@ -252,7 +252,7 @@
           <p class="record-hero-subtitle">旅途、年终复盘，以及留给自己的日常切片。</p>
         </div>
         <div class="record-stats" aria-label="记录统计">
-          <img class="am-section-stamp-peek" src="/images/ave-mujica/stamps/umiri-1.png" alt="" aria-hidden="true" loading="lazy">
+          <img class="am-section-stamp-peek" src="/images/ave-mujica/stamps/umiri-1.png" alt="" aria-hidden="true" width="200" height="165" loading="lazy">
           <button class="record-stat is-active" type="button" data-record-nav="travel">
             <span>12</span>
             <small>游记</small>
@@ -657,8 +657,33 @@
           </a></div></div>
   </section></div>
     </div></main><footer class="footer">
-    <div class="footer-container"><div class="am-footer-stage" aria-hidden="true">
-    <div class="am-footer-crest">
+    <div class="footer-container"><div class="am-footer-stage"><div class="am-footer-plinth" id="am-footer-plinth">
+      <div class="am-plinth-head" aria-hidden="true">
+        <span class="am-plinth-kicker">VOLUMETRIC ALTAR · 終幕の粒子祭壇</span>
+        <span class="am-plinth-telemetry" id="am-plinth-telemetry">VOL_CLOUD: CRESCENT_ORB // PTS:4400</span>
+      </div>
+      <div class="am-plinth-stage">
+        <button type="button" class="am-plinth-arrow" data-plinth-prev aria-label="切换上一座粒子雕塑">←</button>
+        <canvas class="am-plinth-canvas" id="am-plinth-canvas" aria-hidden="true"></canvas>
+        <button type="button" class="am-plinth-arrow" data-plinth-next aria-label="切换下一座粒子雕塑">→</button>
+      </div>
+      <nav class="am-plinth-selector" aria-label="三维粒子祭坛形态与幕域传送">
+        <a href="/archives/" class="am-plinth-tab is-active" data-plinth-idx="0" aria-selected="true">
+          <span>[ 01 ]</span><strong>星盘 · 归档</strong><em>Astrolabe</em>
+        </a>
+        <a href="/#am-cast" class="am-plinth-tab" data-plinth-idx="1" aria-selected="false">
+          <span>[ 02 ]</span><strong>假面 · 五人</strong><em>Masquerade</em>
+        </a>
+        <a href="/categories/%e7%ae%97%e6%b3%95%e7%ab%9e%e8%b5%9b/" class="am-plinth-tab" data-plinth-idx="2" aria-selected="false">
+          <span>[ 03 ]</span><strong>棱晶 · 算法</strong><em>Algorithm</em>
+        </a>
+        <a href="/about/" class="am-plinth-tab" data-plinth-idx="3" aria-selected="false">
+          <span>[ 04 ]</span><strong>王冠 · 关于我</strong><em>Oblivionis</em>
+        </a>
+      </nav>
+    </div>
+
+    <div class="am-footer-crest" aria-hidden="true">
       <span class="am-footer-line"></span>
       <svg class="am-crest-moon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
         <circle cx="24" cy="24" r="21" stroke="currentColor" stroke-width="0.9" stroke-dasharray="3 4" opacity="0.65"/>
@@ -668,8 +693,8 @@
       </svg>
       <span class="am-footer-line"></span>
     </div>
-    <p class="am-footer-motto"><em>Welcome to the World of Ave Mujica</em> · 凌乱之风の記録劇場</p>
-    <div class="am-footer-marquee">
+    <p class="am-footer-motto" aria-hidden="true"><em>Welcome to the World of Ave Mujica</em> · 凌乱之风の記録劇場</p>
+    <div class="am-footer-marquee" aria-hidden="true">
       <div class="am-footer-marquee-track">
         <span>AVE MUJICA</span><span>✦</span><span>MASQUERADE ARCHIVE</span><span>☾</span><span>OBLIVIONIS</span><span>✦</span><span>MESSYWIND CHRONICLES</span><span>☾</span>
         <span>AVE MUJICA</span><span>✦</span><span>MASQUERADE ARCHIVE</span><span>☾</span><span>OBLIVIONIS</span><span>✦</span><span>MESSYWIND CHRONICLES</span><span>☾</span>
@@ -732,7 +757,7 @@
       <video class="am-ambient-video" src="/video/avemujica-bg.mp4" autoplay muted loop playsinline preload="metadata"></video>
     </div>
     <div class="am-curtain-candle" aria-hidden="true"></div>
-    <img class="am-curtain-sakiko" src="/images/ave-mujica/renders/oblivionis-movie.webp" alt="" aria-hidden="true" loading="eager" decoding="async">
+    <img class="am-curtain-sakiko" src="/images/ave-mujica/renders/oblivionis-movie.webp" alt="" aria-hidden="true" width="1600" height="2400" loading="eager" decoding="async">
     <div class="am-curtain-card">
       <span class="am-corner am-corner--tl" aria-hidden="true"></span>
       <span class="am-corner am-corner--tr" aria-hidden="true"></span>
@@ -758,6 +783,121 @@
       </div>
       <p class="am-curtain-footnote">ACT I — MASQUERADE · ENTER OR CLICK</p>
     </div>
+  </div><div class="am-live-stage" id="am-live-stage" aria-hidden="true" data-active="false" data-energy="calm">
+    <div class="am-live-beams">
+      <div class="am-live-beam am-live-beam--left"></div>
+      <div class="am-live-beam am-live-beam--right"></div>
+      <div class="am-live-beam am-live-beam--center"></div>
+    </div>
+    <div class="am-live-pulse-edge" id="am-live-pulse-edge"></div>
+    <div class="am-live-backdrop-lyric" id="am-live-backdrop-lyric">
+      <span class="am-live-bg-text" id="am-live-bg-text" data-text=""></span>
+    </div><canvas class="am-live2d-canvas" id="am-live2d-canvas" aria-hidden="true"></canvas>
+    <div class="am-band-video-layer" id="am-band-video-layer" aria-hidden="true">
+      <div class="am-bv-slot am-bv-slot--timoris" data-bv="timoris">
+        <video class="am-bv-video" data-bv-video="timoris" muted loop playsinline preload="none"></video>
+      </div>
+      <div class="am-bv-slot am-bv-slot--amoris" data-bv="amoris">
+        <video class="am-bv-video" data-bv-video="amoris" muted loop playsinline preload="none"></video>
+      </div>
+      <div class="am-bv-slot am-bv-slot--oblivionis" data-bv="oblivionis">
+        <video class="am-bv-video" data-bv-video="oblivionis" muted loop playsinline preload="none"></video>
+      </div>
+      <div class="am-bv-slot am-bv-slot--mortis" data-bv="mortis">
+        <video class="am-bv-video" data-bv-video="mortis" muted loop playsinline preload="none"></video>
+      </div>
+      <div class="am-bv-slot am-bv-slot--doloris" data-bv="doloris">
+        <video class="am-bv-video" data-bv-video="doloris" muted loop playsinline preload="none"></video>
+      </div>
+    </div>
+  </div><canvas class="am-live-particles" id="am-live-particles" aria-hidden="true" data-active="false"></canvas>
+  <div class="am-live-lyrics-layer" id="am-live-lyrics-layer" aria-hidden="true" data-active="false"></div><div class="am-lyric-bar" id="am-lyric-bar" aria-live="polite" aria-atomic="true" data-visible="false" data-mode="lyric">
+    <div class="am-lyric-bar-inner">
+      <span class="am-lyric-bar-sigil" aria-hidden="true">☾</span>
+      <div class="am-lyric-bar-lines">
+        <p class="am-lyric-bar-main" id="am-lyric-bar-main"></p>
+        <p class="am-lyric-bar-next" id="am-lyric-bar-next"></p>
+      </div>
+      <span class="am-lyric-bar-sigil" aria-hidden="true">✦</span>
+    </div>
+  </div><div class="am-theatre" id="am-theatre" role="dialog" aria-modal="true" aria-labelledby="am-theatre-title" data-state="paused" hidden>
+    <div class="am-theatre-backdrop" id="am-theatre-backdrop" aria-hidden="true">
+      <video class="am-ambient-video am-theatre-video" id="am-theatre-video" data-src="/video/avemujica-bg.mp4" muted loop playsinline preload="none"></video>
+      <div class="am-theatre-wash"></div>
+    </div>
+    <div class="am-theatre-shell">
+      <span class="am-corner am-corner--tl" aria-hidden="true"></span>
+      <span class="am-corner am-corner--tr" aria-hidden="true"></span>
+      <span class="am-corner am-corner--bl" aria-hidden="true"></span>
+      <span class="am-corner am-corner--br" aria-hidden="true"></span>
+      <header class="am-theatre-topbar">
+        <div class="am-theatre-brand">
+          <span class="am-theatre-sigil" aria-hidden="true">☾</span>
+          <span>AVE MUJICA · MASQUERADE LYRIC STAGE</span>
+        </div>
+        <div class="am-theatre-top-actions">
+          <button type="button" class="am-player-icon-btn" id="am-theatre-sub-toggle" aria-label="切换悬浮字幕" title="悬浮字幕开关">
+            <span class="am-lyric-glyph" aria-hidden="true">詞</span>
+          </button>
+          <button type="button" class="am-player-icon-btn am-theatre-close" id="am-theatre-close" aria-label="退出全屏剧场" title="退出 (Esc)">
+            <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+          </button>
+        </div>
+      </header>
+      <div class="am-theatre-body">
+        <aside class="am-theatre-stage-col">
+          <div class="am-theatre-orb">
+            <canvas class="am-theatre-visualizer" id="am-theatre-visualizer" width="360" height="360" aria-hidden="true"></canvas>
+            <div class="am-theatre-vinyl" aria-hidden="true">
+              <svg class="am-theatre-astrolabe" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="110" cy="110" r="102" stroke="currentColor" stroke-width="1" stroke-dasharray="4 6" opacity="0.72"/>
+                <circle cx="110" cy="110" r="82" stroke="currentColor" stroke-width="0.8" opacity="0.45"/>
+                <circle cx="110" cy="110" r="58" stroke="currentColor" stroke-width="0.9" stroke-dasharray="2 5" opacity="0.6"/>
+                <path d="M123 56C95 59 74 82 74 111C74 139 94 162 121 165C101 169 80 162 66 147C46 125 48 90 70 70C85 56 105 52 123 56Z" fill="currentColor" opacity="0.85"/>
+                <path d="M138 92L143 105L156 110L143 115L138 128L133 115L120 110L133 105L138 92Z" fill="currentColor"/>
+              </svg>
+              <img class="am-theatre-stamp" src="/images/ave-mujica/stamps/sakiko-1.png" alt="" aria-hidden="true" width="200" height="165" loading="lazy">
+            </div>
+          </div>
+          <div class="am-theatre-meta">
+            <p class="am-theatre-kicker" id="am-theatre-kicker">NOW PERFORMING · SHUFFLE</p>
+            <h2 class="am-theatre-title" id="am-theatre-title">Ave Mujica</h2>
+            <p class="am-theatre-artist" id="am-theatre-artist">BanG Dream! Ave Mujica</p>
+            <p class="am-theatre-credits" id="am-theatre-credits"></p>
+          </div>
+          <div class="am-theatre-controls-box">
+            <div class="am-player-progress-wrap">
+              <span class="am-player-time" id="am-theatre-current">00:00</span>
+              <input type="range" class="am-player-seek" id="am-theatre-seek" min="0" max="100" value="0" step="0.1" aria-label="播放进度">
+              <span class="am-player-time" id="am-theatre-duration">00:00</span>
+            </div>
+            <div class="am-theatre-transport">
+              <button type="button" class="am-player-icon-btn" id="am-theatre-mode" aria-label="切换播放模式" title="切换播放模式">
+                <i class="fa-solid fa-shuffle" aria-hidden="true"></i>
+              </button>
+              <button type="button" class="am-player-icon-btn" id="am-theatre-prev" aria-label="上一首" title="上一首">
+                <i class="fa-solid fa-backward-step" aria-hidden="true"></i>
+              </button>
+              <button type="button" class="am-player-play-main am-theatre-play" id="am-theatre-toggle" aria-label="播放或暂停">
+                <i class="fa-solid fa-play" aria-hidden="true"></i>
+                <span>奏响</span>
+              </button>
+              <button type="button" class="am-player-icon-btn" id="am-theatre-next" aria-label="下一首" title="下一首">
+                <i class="fa-solid fa-forward-step" aria-hidden="true"></i>
+              </button>
+              <button type="button" class="am-player-icon-btn" id="am-theatre-mute" aria-label="静音切换" title="静音">
+                <i class="fa-solid fa-volume-high" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </aside>
+        <section class="am-theatre-lyrics-col" aria-label="同步歌词">
+          <div class="am-theatre-lyrics-viewport" id="am-theatre-lyrics-viewport">
+            <ul class="am-theatre-lyrics-list" id="am-theatre-lyrics-list"></ul>
+          </div>
+        </section>
+      </div>
+    </div>
   </div><div class="am-player" id="am-player" role="region" aria-label="Ave Mujica 剧场音乐播放器" data-state="paused">
     <audio id="am-bgm-audio" src="/audio/ave-mujica.mp3" preload="metadata"></audio>
     <div class="am-player-deck" id="am-player-deck" hidden>
@@ -771,7 +911,7 @@
           <h3 class="am-player-track" id="am-player-track">Ave Mujica</h3>
           <p class="am-player-artist" id="am-player-artist">BanG Dream! Ave Mujica</p>
         </div>
-        <img class="am-player-stamp" src="/images/ave-mujica/stamps/sakiko-1.png" alt="" aria-hidden="true" loading="lazy">
+        <img class="am-player-stamp" src="/images/ave-mujica/stamps/sakiko-1.png" alt="" aria-hidden="true" width="200" height="165" loading="lazy">
         <button type="button" class="am-player-icon-btn" id="am-player-collapse" aria-label="收起播放器" title="收起">
           <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
         </button>
@@ -805,6 +945,12 @@
             </button>
             <input type="range" class="am-player-volume" id="am-player-volume" min="0" max="1" value="0.55" step="0.01" aria-label="音量">
           </div>
+          <button type="button" class="am-player-icon-btn is-mode-active" id="am-player-lyric-toggle-deck" aria-label="切换悬浮字幕" title="悬浮字幕开关">
+            <span class="am-lyric-glyph" aria-hidden="true">詞</span>
+          </button>
+          <button type="button" class="am-player-icon-btn" id="am-player-theatre-open" aria-label="打开全屏歌词剧场" title="全屏歌词剧场">
+            <i class="fa-solid fa-expand" aria-hidden="true"></i>
+          </button>
           <button type="button" class="am-player-icon-btn" id="am-player-replay-curtain" aria-label="重温开场帷幕" title="重温开场帷幕">
             <i class="fa-solid fa-masks-theater" aria-hidden="true"></i>
           </button>
@@ -812,10 +958,20 @@
       </div>
       <div class="am-player-setlist-wrap">
         <div class="am-player-setlist-head">
-          <span>SETLIST · 6 TRACKS</span>
+          <div class="am-player-tabs" role="tablist" aria-label="歌词与曲目切换">
+            <button type="button" class="am-player-tab is-active" id="am-tab-lyrics" role="tab" aria-selected="true" aria-controls="am-deck-lyrics-panel" data-am-deck-tab="lyrics">LYRICS · 歌词</button>
+            <button type="button" class="am-player-tab" id="am-tab-setlist" role="tab" aria-selected="false" aria-controls="am-deck-setlist-panel" data-am-deck-tab="setlist">SETLIST · 6</button>
+          </div>
           <span id="am-player-mode-label">随机播放</span>
         </div>
-        <ul class="am-player-playlist" id="am-player-playlist" aria-label="曲目列表"></ul>
+        <div class="am-deck-lyrics-panel" id="am-deck-lyrics-panel" role="tabpanel" aria-labelledby="am-tab-lyrics">
+          <div class="am-deck-lyrics-viewport" id="am-deck-lyrics-viewport">
+            <ul class="am-deck-lyrics-list" id="am-deck-lyrics-list" aria-label="同步歌词列表"></ul>
+          </div>
+        </div>
+        <div class="am-deck-setlist-panel" id="am-deck-setlist-panel" role="tabpanel" aria-labelledby="am-tab-setlist" hidden>
+          <ul class="am-player-playlist" id="am-player-playlist" aria-label="曲目列表"></ul>
+        </div>
       </div>
     </div>
 
@@ -836,6 +992,12 @@
       </button>
       <button type="button" class="am-player-pill-next" id="am-player-next-pill" aria-label="切换下一首" title="下一首">
         <i class="fa-solid fa-forward-step" aria-hidden="true"></i>
+      </button>
+      <button type="button" class="am-player-pill-next is-active" id="am-player-lyric-toggle" aria-label="切换悬浮字幕" aria-pressed="true" title="悬浮歌词开关">
+        <span class="am-lyric-glyph" aria-hidden="true">詞</span>
+      </button>
+      <button type="button" class="am-player-pill-next" id="am-player-theatre-pill" aria-label="打开全屏歌词剧场" title="全屏歌词剧场">
+        <i class="fa-solid fa-expand" aria-hidden="true"></i>
       </button>
       <span class="am-player-eq" aria-hidden="true">
         <i></i><i></i><i></i><i></i>

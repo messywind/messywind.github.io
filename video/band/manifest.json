@@ -1,0 +1,30 @@
+{
+  "_readme": "透明通道演奏视频清单：每个成员配置 webm（Chrome/Edge/Firefox VP9 Alpha）与可选 mov（Safari HEVC Alpha）。留空时该成员自动使用官方 Live2D 兜底。",
+  "members": {
+    "oblivionis": {
+      "webm": "",
+      "mov": "",
+      "baseRate": 1.0,
+      "burstRate": 1.55
+    },
+    "timoris": {
+      "webm": "",
+      "mov": "",
+      "baseRate": 0.96,
+      "burstRate": 1.38
+    },
+    "amoris":     { "webm": "", "mov": "", "baseRate": 1.05, "burstRate": 1.65 },
+    "mortis": {
+      "webm": "",
+      "mov": "",
+      "baseRate": 1.0,
+      "burstRate": 1.52
+    },
+    "doloris": {
+      "webm": "",
+      "mov": "",
+      "baseRate": 1.0,
+      "burstRate": 1.42
+    }
+  }
+}

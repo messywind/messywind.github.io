@@ -1,0 +1,30 @@
+{
+  "version": "Sample 1.0.0",
+  "model": "mutsumi_other-25.moc",
+  "textures": [
+    "texture_00.png",
+    "texture_01.png"
+  ],
+  "motions": {
+    "idle": [
+      {
+        "file": "maskon_idle01.mtn"
+      }
+    ],
+    "burst": [
+      {
+        "file": "maskon_kime01.mtn"
+      },
+      {
+        "file": "maskon_angry01.mtn"
+      },
+      {
+        "file": "maskon_smile01.mtn"
+      },
+      {
+        "file": "maskon_nf01.mtn"
+      }
+    ]
+  },
+  "physics": "mutsumi_other-25.physics.json"
+}
