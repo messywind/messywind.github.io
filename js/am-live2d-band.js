@@ -62,7 +62,8 @@ export async function createAveMujicaLive2DBand(canvas) {
     backgroundAlpha: 0,
     antialias: true,
     autoStart: true,
-    resolution: Math.min(window.devicePixelRatio || 1, 1.5),
+    powerPreference: "high-performance",
+    resolution: Math.min(window.devicePixelRatio || 1, 1.25),
     autoDensity: true,
     width: window.innerWidth || 1440,
     height: window.innerHeight || 900,
@@ -88,12 +89,13 @@ export async function createAveMujicaLive2DBand(canvas) {
   };
 
   let lastBurstMotionAt = 0;
+  let viewW = window.innerWidth || 1440;
+  let viewH = window.innerHeight || 900;
 
   const onPointerMove = (ev) => {
-    const w = window.innerWidth || 1440;
-    const h = window.innerHeight || 900;
-    liveState.pointerX = (ev.clientX / w) * 2 - 1;
-    liveState.pointerY = -((ev.clientY / h) * 2 - 1);
+    if (!liveState.active) return;
+    liveState.pointerX = (ev.clientX / viewW) * 2 - 1;
+    liveState.pointerY = -((ev.clientY / viewH) * 2 - 1);
     liveState.hasPointer = true;
   };
   window.addEventListener("pointermove", onPointerMove, { passive: true });
@@ -101,6 +103,8 @@ export async function createAveMujicaLive2DBand(canvas) {
   const layoutAll = () => {
     const w = window.innerWidth || 1440;
     const h = window.innerHeight || 900;
+    viewW = w;
+    viewH = h;
     app.renderer.resize(w, h);
 
     // Keep all 5 mascots strictly inside the open side gutters outside the 1100px center column,
